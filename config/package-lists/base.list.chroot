@@ -1,0 +1,10 @@
+sudo
+nano
+curl
+wget
+htop
+neofetch
+bash-completion
+net-tools
+iproute2
+openssh-client

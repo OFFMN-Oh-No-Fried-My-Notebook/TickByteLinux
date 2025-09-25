@@ -1,0 +1,25 @@
+# 系统目录和文件
+/chroot/
+/var/
+/etc/
+/tmp/
+
+# 编辑器临时文件
+*.swp
+*.swo
+*~
+.#*
+
+# 编译生成文件
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+# 其他
+.DS_Store
+Thumbs.db
+.cache/
+.idea/
+.vscode/

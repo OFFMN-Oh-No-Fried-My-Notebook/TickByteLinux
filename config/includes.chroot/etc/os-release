@@ -1,0 +1,8 @@
+NAME="TickByte Linux(基于 Debian)"
+VERSION="Beta002"
+ID=tickbyte
+ID_LIKE=debian
+PRETTY_NAME="TickByte Linux Beta002"
+VERSION_CODENAME=tickbyte
+SUPPORT_URL="null"
+BUG_REPORT_URL="null"

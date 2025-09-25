@@ -1,0 +1,15 @@
+build-essential
+git
+python3
+lsb-release
+util-linux
+lm-sensors
+procps
+net-tools
+iproute2
+alsa-utils
+pulseaudio
+libasound2
+libpulse0
+gstreamer1.0-plugins-base
+gstreamer1.0-plugins-good
